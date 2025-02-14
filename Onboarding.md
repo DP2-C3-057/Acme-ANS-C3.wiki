@@ -1,5 +1,3 @@
-# 🛫 Onboarding
-
 ### ✈️ Bienvenido al Proyecto Acme AirNav Solutions
 
 **Acme AirNav Solutions, Inc. (Acme ANS, Inc.)** es una empresa ficticia que desarrolla software para ayudar a los aeropuertos a gestionar sus recursos y coordinar operaciones.
