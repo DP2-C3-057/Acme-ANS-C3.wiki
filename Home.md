@@ -1,5 +1,5 @@
 ## Bienvenido a la Wiki de Acme ANS del grupo C1-057.
 
-- [📙 Accede a nuestra wiki en Español](Onboarding - Español)
-- [📘Access our wiki in English](Onboarding - English)
+- [📙 Accede a nuestra wiki en Español](OnboardingEs)
+- [📘Access our wiki in English](OnboardingEn)
 
