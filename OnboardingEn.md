@@ -15,6 +15,7 @@ The goal of this project is to create a **WIS (Web Information System)** to opti
 ## 📖 Getting Started  
 
 🔹 [Team workflow](WorkflowEn)  
+🔹 [Branching](BranchingEn)
 
 ---
 
