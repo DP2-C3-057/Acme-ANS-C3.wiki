@@ -14,4 +14,4 @@ En este apartado se lleva el control de las sanciones acumuladas por cada estudi
 | Molins López, Alexis          |              |              |           |
 | Moreno Guerrero, José Manuel  |              |              |           |
 
-🔙[Home](Home)
+🔙[Atrás](OnboardingEs)
