@@ -17,4 +17,11 @@ The goal of this project is to create a **WIS (Web Information System)** to opti
 🔹 [Team workflow](WorkflowEn)  
 
 ---
+
+## 🏆 Recognitions and Penalties  
+
+🔹 [Deliverable's Best Student](BestStudentEn)  
+🔹 [Penalty Log](SanctionsLogEn)  
+
+---
 🔙[Home](Home)
