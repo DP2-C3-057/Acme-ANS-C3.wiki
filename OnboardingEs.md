@@ -18,4 +18,11 @@ El objetivo de este proyecto es crear un **WIS (Web Information System)** para o
 
 ---
 
+## 🏆 Reconocimientos y Sanciones  
+
+🔹 [El estudiante del entregable](BestStudentEs)  
+🔹 [Registro de sanciones](SanctionsLogEs)  
+
+---  
+
 🔙[Home](Home)
