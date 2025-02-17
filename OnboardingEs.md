@@ -15,6 +15,7 @@ El objetivo de este proyecto es crear un **WIS (Web Information System)** para o
 ## 📖 Primeros pasos
 
 🔹 [Flujo de trabajo del equipo](WorkflowEs)
+
 🔹 [Nomenclatura de ramas](NomenclaturaEs)
 
 ---
