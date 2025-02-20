@@ -1,7 +1,6 @@
 # 🏆 Mejores Estudiante del Entregable 01  
 
-## 🎖️ Pablo Alcántara Bernal  
-## 🎖️ José Manuel Moreno Guerrero   
+## 🎖️ Pablo Alcántara Bernal  y 🎖️ José Manuel Moreno Guerrero
 
 ---  
 
