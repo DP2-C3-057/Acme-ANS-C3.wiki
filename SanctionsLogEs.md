@@ -9,9 +9,9 @@ En este apartado se lleva el control de las sanciones acumuladas por cada estudi
 | Estudiante                    | 🟡 Amarillas | 🟠 Naranjas | 🔴 Rojas |
 |-------------------------------|--------------|--------------|-----------|
 | Alcántara Bernal, Pablo       |              |              |           |
-| Harana Mancilla, Rafael       |              |              |           |
-| López Moyano, Rocío           |              |              |           |
-| Molins López, Alexis          |              |              |           |
+| Harana Mancilla, Rafael       | 🟡🟡        |              |           |
+| López Moyano, Rocío           | 🟡🟡        |              |           |
+| Molins López, Alexis          | 🟡           | 🟠           |           |
 | Moreno Guerrero, José Manuel  |              |              |           |
 
 🔙[Atrás](OnboardingEs)
